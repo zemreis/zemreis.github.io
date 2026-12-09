@@ -79,7 +79,8 @@ No `index.html`, confirma estes links:
 
 - LinkedIn: `https://www.linkedin.com/in/zemreiss/`
 - GitHub: `https://github.com/zemreis`
-- Site: `https://zemreis.github.io/`
+- Site do portfólio: `https://zemreis.github.io/`
+- Projeto ALVA Saúde e Terapias: `https://zemreis.github.io/avaclinica/`
 - Repositório: `https://github.com/zemreis/zemreis.github.io`
 - Email: `jmaalmeidadosreis@gmail.com`
 
