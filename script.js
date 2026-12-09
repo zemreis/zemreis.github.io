@@ -144,6 +144,9 @@ const translations = {
         project2Item1: "Apresentação de seis especialidades e da equipa clínica.",
         project2Item2: "Formulário de marcação preparado para envio por WhatsApp ou email.",
         project2Item3: "Interface responsiva com navegação adaptada a dispositivos móveis.",
+        project3Title: "Próximos projetos",
+        project3Desc: "Novos projetos estão em desenvolvimento. Esta secção vai crescer à medida que o percurso em Informática avança.",
+        project3Label: "Em breve",
 
         contactEyebrow: "07 / CONTACTO",
         contactTitle: "Vamos conversar?",
@@ -296,6 +299,9 @@ const translations = {
         project2Item1: "Showcases six specialties and the clinic team.",
         project2Item2: "Appointment request form prepared for WhatsApp or email.",
         project2Item3: "Responsive interface with mobile-friendly navigation.",
+        project3Title: "Upcoming projects",
+        project3Desc: "New projects are in development. This section will grow as my journey in Computer Science continues.",
+        project3Label: "Coming soon",
 
         contactEyebrow: "07 / CONTACT",
         contactTitle: "Let's talk?",
