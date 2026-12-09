@@ -82,7 +82,6 @@ No `index.html`, confirma estes links:
 - Site do portfólio: `https://zemreis.github.io/`
 - Projeto ALVA Saúde e Terapias: `https://zemreis.github.io/avaclinica/`
 - Repositório: `https://github.com/zemreis/zemreis.github.io`
-- Email: `jmaalmeidadosreis@gmail.com`
 
 O email fica visível publicamente na secção de contacto. Se preferires não o
 expor, remove o bloco do email em `index.html` ou substitui por outro endereço.
