@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>José Miguel Reis | Portfólio</title>
+    <meta name="description" content="Portfólio de José Miguel Reis, estudante de Informática na EST-IPCB, com interesse em cloud, inteligência artificial, IoT, segurança e desenvolvimento web.">
+    <meta name="author" content="José Miguel Reis">
+    <meta name="theme-color" content="#f7f7fb">
+
+    <meta property="og:title" content="José Miguel Reis | Portfólio">
+    <meta property="og:description" content="Estudante de Informática na EST-IPCB. Cloud, IA, IoT, segurança e desenvolvimento web.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zemreis.github.io/">
+    <meta property="og:site_name" content="José Miguel Reis">
+    <meta property="og:locale" content="pt_PT">
+    <!-- Atualiza este URL se o nome do repositório mudar -->
+    <meta property="og:image" content="https://zemreis.github.io/images/jose-miguel-reis.jpg">
+    <meta property="og:image:alt" content="José Miguel Reis">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="José Miguel Reis | Portfólio">
+    <meta name="twitter:description" content="Estudante de Informática na EST-IPCB. Cloud, IA, IoT, segurança e desenvolvimento web.">
+    <meta name="twitter:image" content="https://zemreis.github.io/images/jose-miguel-reis.jpg">
+    <link rel="canonical" href="https://zemreis.github.io/">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Evita o "flash" de tema errado antes do CSS carregar -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("portfolio-theme");
+                var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+                document.documentElement.dataset.theme = theme;
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main" data-translate="skipLink">Saltar para o conteúdo</a>
+
+    <header class="header">
+        <div class="wrap header-inner">
+            <a href="#home" class="logo" aria-label="José Miguel Reis — início">
+                José Miguel Reis<span class="logo-dot">.</span>
+            </a>
+
+            <div class="navigation">
+                <nav aria-label="Navegação principal">
+                    <a href="#about" data-translate="navAbout">Sobre</a>
+                    <a href="#education" data-translate="navEducation">Formação</a>
+                    <a href="#experience" data-translate="navExperience">Experiência</a>
+                    <a href="#skills" data-translate="navSkills">Competências</a>
+                    <a href="#certifications" data-translate="navCertifications">Certificações</a>
+                    <a href="#projects" data-translate="navProjects">Projetos</a>
+                    <a href="#contact" data-translate="navContact">Contacto</a>
+                </nav>
+            </div>
+
+            <div class="controls">
+                <button type="button" id="languageToggle" class="control-btn" aria-label="Mudar para inglês (EN)" title="Mudar para inglês (EN)">EN</button>
+                <button type="button" id="themeToggle" class="control-btn" aria-label="Ativar tema escuro" title="Ativar tema escuro">☾</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Boas-vindas -->
+        <section class="welcome-section" id="home">
+            <div class="wrap welcome-grid">
+                <div class="welcome-content">
+                    <p class="hero-chip">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-translate="heroChip">Aberto a aprender e colaborar</span>
+                    </p>
+
+                    <h1>
+                        <span class="welcome-greeting" data-translate="heroHello">Olá, sou</span>
+                        <span class="welcome-name">José Miguel Reis<span class="accent">.</span></span>
+                    </h1>
+
+                    <h2 class="welcome-role" data-translate="heroRole">Estudante de Informática · EST-IPCB</h2>
+
+                    <p class="welcome-description" data-translate="heroIntro">
+                        Estudante de Informática no Instituto Politécnico de Castelo Branco, apaixonado por tecnologia e em constante aprendizagem. Interesses em computação em nuvem, inteligência artificial, IoT, segurança e desenvolvimento web.
+                    </p>
+
+                    <div class="welcome-buttons">
+                        <a href="#contact" class="btn primary" data-translate="heroContact">Contacta-me</a>
+                        <a href="https://www.linkedin.com/in/zemreiss/" class="btn secondary" target="_blank" rel="noopener noreferrer">
+                            <span data-translate="heroLinkedIn">LinkedIn</span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="profile">
+                    <img src="images/jose-miguel-reis.jpg"
+                         alt="Retrato de José Miguel Reis"
+                         class="profile-image"
+                         width="800" height="800"
+                         fetchpriority="high" decoding="async">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre -->
+        <section class="section" id="about">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="aboutEyebrow">01 / SOBRE</p>
+                <h2 data-translate="aboutTitle">Um pouco sobre mim.</h2>
+
+                <div class="about-intro">
+                    <p data-translate="aboutP1">
+                        Sou estudante de Informática no Instituto Politécnico de Castelo Branco (EST-IPCB), com interesse por tecnologia e pelo desenvolvimento de soluções que ligam pessoas e ideias.
+                    </p>
+                    <p data-translate="aboutP2">
+                        Antes e durante este percurso, trabalhei na restauração, em vários restaurantes e quiosques. Essa experiência deu-me competências que levo para a tecnologia: comunicação, trabalho em equipa, atendimento ao público e capacidade de adaptação.
+                    </p>
+                    <p data-translate="aboutP3">
+                        Tenho procurado complementar a formação com certificações em áreas como computação em nuvem, inteligência artificial, realidade aumentada, segurança, HTML5, IoT, design thinking, marketing digital e estratégia digital. Participei também em projetos voluntários, ações de formação e eventos de ciência e tecnologia.
+                    </p>
+                    <p data-translate="aboutP4">
+                        Procuro desafios que promovam o meu crescimento pessoal e profissional e que me permitam colaborar em equipas multidisciplinares e ambientes inovadores.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <article class="about-card">
+                        <h3 data-translate="aboutCard1Title">Formação</h3>
+                        <ul class="about-list">
+                            <li>
+                                <strong data-translate="aboutCard1CourseLabel">Curso:</strong>
+                                <span data-translate="aboutCard1Course">Informática</span>
+                            </li>
+                            <li>
+                                <strong data-translate="aboutCard1SchoolLabel">Instituição:</strong>
+                                <span data-translate="aboutCard1School">EST-IPCB</span>
+                            </li>
+                            <li>
+                                <strong data-translate="aboutCard1StatusLabel">Estado:</strong>
+                                <span data-translate="aboutCard1Status">Em curso</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 data-translate="aboutCard2Title">Experiência</h3>
+                        <ul class="about-list">
+                            <li>
+                                <strong data-translate="aboutCard2AreaLabel">Área:</strong>
+                                <span data-translate="aboutCard2Area">Restauração</span>
+                            </li>
+                            <li>
+                                <strong data-translate="aboutCard2RoleLabel">Função:</strong>
+                                <span data-translate="aboutCard2Role">Empregado de mesa</span>
+                            </li>
+                            <li>
+                                <strong data-translate="aboutCard2SkillsLabel">Competências:</strong>
+                                <span data-translate="aboutCard2Skills">Comunicação, trabalho em equipa e atendimento ao público.</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 data-translate="aboutCard3Title">Certificações</h3>
+                        <ul class="about-list">
+                            <li data-translate="aboutCard3Text1">Nove áreas certificadas.</li>
+                            <li data-translate="aboutCard3Text2">Cloud, IA, realidade aumentada, segurança, HTML5 e IoT.</li>
+                            <li data-translate="aboutCard3Text3">Design thinking, marketing digital e estratégia digital.</li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 data-translate="aboutCard4Title">Interesses</h3>
+                        <ul class="about-list">
+                            <li data-translate="aboutCard4Text1">Tecnologia e inovação.</li>
+                            <li data-translate="aboutCard4Text2">Ciência e eventos de tecnologia.</li>
+                            <li data-translate="aboutCard4Text3">Voluntariado e formação contínua.</li>
+                            <li data-translate="aboutCard4Text4">Equipas multidisciplinares.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formação -->
+        <section class="section" id="education">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="educationEyebrow">02 / FORMAÇÃO</p>
+                <h2 data-translate="educationTitle">Formação.</h2>
+
+                <div class="timeline">
+                    <article>
+                        <div class="timeline-date" data-translate="educationDate">Em curso</div>
+                        <div class="timeline-content">
+                            <h3 data-translate="educationCourse">Informática</h3>
+                            <p class="timeline-place" data-translate="educationSchool">Instituto Politécnico de Castelo Branco — EST-IPCB</p>
+                            <p class="timeline-note" data-translate="educationNote">Formação complementada por certificações tecnológicas.</p>
+
+                            <ul>
+                                <li data-translate="educationItem1">Computação em nuvem</li>
+                                <li data-translate="educationItem2">Inteligência artificial</li>
+                                <li data-translate="educationItem3">Realidade aumentada</li>
+                                <li data-translate="educationItem4">IoT — Internet das Coisas</li>
+                                <li data-translate="educationItem5">HTML5</li>
+                                <li data-translate="educationItem6">Segurança</li>
+                                <li data-translate="educationItem7">Design thinking</li>
+                                <li data-translate="educationItem8">Marketing digital e estratégia digital</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiência -->
+        <section class="section" id="experience">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="experienceEyebrow">03 / EXPERIÊNCIA</p>
+                <h2 data-translate="experienceTitle">Experiência.</h2>
+
+                <div class="timeline">
+                    <article>
+                        <div class="timeline-date" data-translate="experienceDate">Últimos anos</div>
+                        <div class="timeline-content">
+                            <h3 data-translate="experienceRole">Empregado de mesa</h3>
+                            <p class="timeline-place" data-translate="experienceCompany">Restauração — vários restaurantes e quiosques</p>
+                            <p class="timeline-location" data-translate="experienceLocation">Portugal</p>
+                            <p class="experience-summary" data-translate="experienceSummary">Atendimento ao público em ambiente de elevado ritmo.</p>
+
+                            <ul>
+                                <li data-translate="experienceItem1">Atendimento ao público e apoio ao cliente.</li>
+                                <li data-translate="experienceItem2">Trabalho em equipa e coordenação com colegas.</li>
+                                <li data-translate="experienceItem3">Comunicação clara e resolução de situações do dia a dia.</li>
+                                <li data-translate="experienceItem4">Adaptação a diferentes espaços, horários e equipas.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competências -->
+        <section class="section" id="skills">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="skillsEyebrow">04 / COMPETÊNCIAS</p>
+                <h2 data-translate="skillsTitle">Competências.</h2>
+
+                <div class="skills">
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat1">Tecnologias Web</h3>
+                        <p class="skill-desc" data-translate="skillCat1Desc">Estrutura e boas práticas para páginas web.</p>
+                        <ul>
+                            <li data-translate="skillCat1Item1">HTML5</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat2">Cloud &amp; IoT</h3>
+                        <p class="skill-desc" data-translate="skillCat2Desc">Fundamentos de serviços em nuvem e dispositivos conectados.</p>
+                        <ul>
+                            <li data-translate="skillCat2Item1">Computação em nuvem</li>
+                            <li data-translate="skillCat2Item2">Internet das Coisas (IoT)</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat3">Inteligência Artificial</h3>
+                        <p class="skill-desc" data-translate="skillCat3Desc">Introdução a sistemas inteligentes e experiências imersivas.</p>
+                        <ul>
+                            <li data-translate="skillCat3Item1">Inteligência artificial</li>
+                            <li data-translate="skillCat3Item2">Realidade aumentada</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat4">Segurança</h3>
+                        <p class="skill-desc" data-translate="skillCat4Desc">Noções de segurança digital.</p>
+                        <ul>
+                            <li data-translate="skillCat4Item1">Segurança</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat5">Estratégia Digital</h3>
+                        <p class="skill-desc" data-translate="skillCat5Desc">Pensamento estratégico e comunicação digital.</p>
+                        <ul>
+                            <li data-translate="skillCat5Item1">Design thinking</li>
+                            <li data-translate="skillCat5Item2">Marketing digital</li>
+                            <li data-translate="skillCat5Item3">Estratégia digital</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3 data-translate="skillCat6">Soft Skills</h3>
+                        <p class="skill-desc" data-translate="skillCat6Desc">Competências desenvolvidas na restauração e em trabalho de equipa.</p>
+                        <ul>
+                            <li data-translate="skillCat6Item1">Trabalho em equipa</li>
+                            <li data-translate="skillCat6Item2">Comunicação</li>
+                            <li data-translate="skillCat6Item3">Atendimento ao público</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificações -->
+        <section class="section" id="certifications">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="certificationsEyebrow">05 / CERTIFICAÇÕES</p>
+                <h2 data-translate="certificationsTitle">Certificações.</h2>
+                <p class="section-intro" data-translate="certificationsIntro">
+                    Ao longo do percurso, concluí formações e certificações em diferentes áreas da tecnologia e da estratégia digital.
+                </p>
+
+                <div class="certifications">
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert1">Computação em Nuvem</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert2">Inteligência Artificial</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert3">Realidade Aumentada</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert4">Internet das Coisas (IoT)</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert5">HTML5</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert6">Segurança</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert7">Design Thinking</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert8">Marketing Digital</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+
+                    <article class="cert-card">
+                        <span class="cert-check" aria-hidden="true">✓</span>
+                        <div>
+                            <h3 data-translate="cert9">Estratégia Digital</h3>
+                            <p data-translate="certLabel">Certificação</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section class="section" id="projects">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="projectsEyebrow">06 / PROJETOS</p>
+                <h2 data-translate="projectsTitle">Projetos.</h2>
+
+                <div class="projects">
+                    <article class="project-card">
+                        <div class="project-top">
+                            <h3 data-translate="project1Title">Portfólio Pessoal</h3>
+                            <span class="project-badge" data-translate="project1Badge">Em destaque</span>
+                        </div>
+
+                        <p class="project-description" data-translate="project1Desc">
+                            Website responsivo criado para reunir o meu percurso, competências e certificações. Inclui tema claro/escuro, alternância entre português e inglês e um layout adaptado a telemóvel.
+                        </p>
+
+                        <ul>
+                            <li data-translate="project1Item1">Desenvolvido de raiz com HTML5, CSS3 e JavaScript.</li>
+                            <li data-translate="project1Item2">Tema claro e escuro com preferência guardada no navegador.</li>
+                            <li data-translate="project1Item3">Versões em português e inglês.</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="https://zemreis.github.io/" target="_blank" rel="noopener noreferrer">
+                                <span data-translate="projectLive">Ver online</span>
+                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/zemreis/zemreis.github.io" target="_blank" rel="noopener noreferrer">
+                                <span data-translate="projectGithub">GitHub</span>
+                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+
+                        <div class="project-technologies">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card-soon">
+                        <span class="soon-icon" aria-hidden="true">+</span>
+                        <h3 data-translate="project2Title">Próximos projetos</h3>
+                        <p class="project-description" data-translate="project2Desc">
+                            Novos projetos estão em desenvolvimento. Esta secção vai crescer à medida que o percurso em Informática avança.
+                        </p>
+                        <span class="soon-label" data-translate="project2Label">Em breve</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="section contact" id="contact">
+            <div class="wrap">
+                <p class="eyebrow" data-translate="contactEyebrow">07 / CONTACTO</p>
+                <h2 data-translate="contactTitle">Vamos conversar?</h2>
+                <p class="contact-intro" data-translate="contactIntro">
+                    Tens uma oportunidade, um projeto ou uma ideia para partilhar? Fala comigo.
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:jmaalmeidadosreis@gmail.com" class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div>
+                            <span data-translate="contactEmailLabel">Email</span>
+                            <strong>jmaalmeidadosreis@gmail.com</strong>
+                        </div>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/zemreiss/" class="contact-item" target="_blank" rel="noopener noreferrer">
+                        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <rect x="2" y="9" width="4" height="12" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="4" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <div>
+                            <span data-translate="contactLinkedinLabel">LinkedIn</span>
+                            <strong>José Miguel Reis</strong>
+                        </div>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://github.com/zemreis" class="contact-item" target="_blank" rel="noopener noreferrer">
+                        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div>
+                            <span data-translate="contactGithubLabel">GitHub</span>
+                            <strong>zemreis</strong>
+                        </div>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <div>
+                            <span data-translate="contactLocationLabel">Localização</span>
+                            <strong data-translate="contactLocationValue">Portugal</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <p>© <span id="year">2026</span> José Miguel Reis. <span data-translate="footerRights">Todos os direitos reservados.</span></p>
+            <a href="#home" class="back-to-top">
+                <span data-translate="backToTop">Voltar ao topo</span> ↑
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
